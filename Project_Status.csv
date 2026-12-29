@@ -1,0 +1,11 @@
+Category,,
+Historical membership file,Structurally checked; semantics/provenance pending,"1,347,229 rows; 2,712 snapshots; 1,202 tickers; 1996-01-02 to 2026-06-02; no duplicate date/ticker pairs."
+QuantConnect history exploration,Completed initial exploration,"Permanent security IDs, ticker mapping behavior, overlapping histories and data gaps examined."
+Corporate-action diagnostics,Partially completed,TWTR cash merger correction; SIVB zero recovery; AAPL FIFO/split/dividend; XLNX?AMD fractional consideration unresolved.
+Five-ticker security audit,Initial pass completed; unresolved items remain,"ABI, ACV, ADCT, Sprint (S/FON), SEG. See Evidence Register."
+Post-delisting audit,Initial pass completed,"8 post-delisting blocks totaling 9,286 reported bars; 7 within-valid-period blocks totaling 17,996 reported bars."
+Broader exception population,Not complete,Extend the process to other flagged tickers; do not silently discard missing or anomalous symbols.
+Price-history validation,Not complete,"Establish canonical security identity, valid windows, gaps, duplicate histories and price provenance."
+Corporate-action accounting engine,Not complete,"Need robust multi-lot, partial fill, split, dividend, ticker change, merger and fractional-share handling."
+Strategy implementation,Not started,Do not begin until data audit and accounting controls are sufficiently reliable.
+Backtests,Not started,No QuantConnect backtests/QCC consumption during current data audit.

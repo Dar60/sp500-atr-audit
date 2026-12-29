@@ -1,0 +1,18 @@
+Post-Delisting Price-Block Audit,,,,,,,,
+Reported dates/classifications from the latest user-pasted audit. Some reported bar counts may be one bar short; date boundaries/classifications are the primary evidence.,,,,,,,,
+Ticker,Security ID,Valid through (last valid date),Block,First price date,Last price date,Bars (reported),Classification,Treatment
+ABI,PKN R735QTJ8XC9X,2008-11-21,1,1999-01-04,2008-11-21,2482,WITHIN_VALID_PERIOD,Retain subject to identity/quality checks
+ABI,PKN R735QTJ8XC9X,2008-11-21,2,2009-05-11,2014-04-29,567,ENTIRE_BLOCK_AFTER_DELISTING,Exclude pending provenance
+ABI,PKN R735QTJ8XC9X,2008-11-21,3,2025-06-26,2025-12-31,122,ENTIRE_BLOCK_AFTER_DELISTING,Exclude pending provenance
+ACV,ACV 2T,2011-05-10,1,1999-01-04,2011-05-10,3107,WITHIN_VALID_PERIOD,Retain subject to identity/quality checks
+ACV,ACV 2T,2011-05-10,2,2015-05-22,2025-12-31,2669,ENTIRE_BLOCK_AFTER_DELISTING,Exclude pending provenance
+ACV,ACV R735QTJ8XC9X,2011-05-10,1,1999-01-04,2011-05-10,3107,WITHIN_VALID_PERIOD,Potential duplicate ID; don't double-count
+ACV,ACV R735QTJ8XC9X,2011-05-10,2,2015-05-22,2025-12-31,2669,ENTIRE_BLOCK_AFTER_DELISTING,Exclude pending provenance
+ADCT,ADCT R735QTJ8XC9X,2010-12-09,1,1999-01-04,2010-12-09,3003,WITHIN_VALID_PERIOD,Retain subject to identity/quality checks
+ADCT,ADCT R735QTJ8XC9X,2010-12-09,2,2020-05-15,2025-12-31,1415,ENTIRE_BLOCK_AFTER_DELISTING,Exclude pending provenance
+S,FON R735QTJ8XC9X,2020-03-31,1,1999-01-04,2020-03-31,5343,WITHIN_VALID_PERIOD,Retain; Sprint continued after S&P removal
+S,FON R735QTJ8XC9X,2020-03-31,2,2021-06-30,2025-12-31,1132,ENTIRE_BLOCK_AFTER_DELISTING,Exclude pending provenance
+SEG,SEG 2T,2000-11-21,1,1999-01-04,2000-11-21,477,WITHIN_VALID_PERIOD,Retain subject to issuer verification
+SEG,SEG 2T,2000-11-21,2,2024-08-01,2025-12-31,356,ENTIRE_BLOCK_AFTER_DELISTING,Exclude pending provenance
+SEG,SEG R735QTJ8XC9X,2000-11-21,1,1999-01-04,2000-11-21,477,WITHIN_VALID_PERIOD,Potential duplicate ID; don't double-count
+SEG,SEG R735QTJ8XC9X,2000-11-21,2,2024-08-01,2025-12-31,356,ENTIRE_BLOCK_AFTER_DELISTING,Exclude pending provenance

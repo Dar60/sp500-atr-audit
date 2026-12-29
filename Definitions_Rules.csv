@@ -1,0 +1,13 @@
+Term,
+CONFIRMED,Directly supported by multiple consistent pieces of evidence in the current audit. Does not mean every price bar is validated.
+PARTIALLY CONFIRMED,"Some identity or event evidence is strong, but at least one material identity, continuity, or price-provenance question remains."
+UNRESOLVED,Evidence is insufficient or conflicting. Do not assume identity or include questionable history.
+Within valid period,The entire observed price block falls on or before the currently identified last valid date. Still subject to issuer/continuity and data-quality checks.
+Entire block after delisting,The entire observed price block starts after the identified delisting boundary. Exclude unless provenance demonstrates it belongs to the same security under a valid corporate-action treatment.
+90-day gap screen,A gap over 90 calendar days flags a price block for investigation; it does not prove ticker reuse or issuer change.
+Security ID,QuantConnect permanent identifier returned for a mapping date. It must not be treated as conclusive proof that every returned price bar belongs to the intended issuer.
+Count caveat,Some bar counts in the latest audit may be one bar short. Use the reported first/last dates and classification as the primary boundary evidence until counts are recomputed.
+No silent exclusions,"Missing symbols, unresolved securities, and post-delisting blocks must remain visible in an exception log. Do not quietly drop them."
+Working notebook,Use research_clean.ipynb. Keep original backup exports unchanged as historical references.
+Execution constraint,Research notebook only during this audit. Do not spend QuantConnect backtest credits/QCC until the data audit is ready.
+Next action,"Refine this register with new evidence, then investigate unresolved identity/price provenance questions. Do not rerun completed diagnostic tests without a specific reason."
