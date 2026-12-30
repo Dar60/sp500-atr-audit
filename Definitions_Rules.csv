@@ -1,4 +1,4 @@
-Term,Unnamed: 1
+Term,Definition
 CONFIRMED,Directly supported by multiple consistent pieces of evidence in the current audit. Does not mean every price bar is validated.
 PARTIALLY CONFIRMED,"Some identity or event evidence is strong, but at least one material identity, continuity, or price-provenance question remains."
 UNRESOLVED,Evidence is insufficient or conflicting. Do not assume identity or include questionable history.
